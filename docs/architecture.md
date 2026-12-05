@@ -6,7 +6,7 @@ Proxmox virtualization, Ubuntu Docker/Compose application runtime, TrueNAS share
 
 ## Reliability priorities
 
-- Replace workstation-dependent internet sharing with a resilient independent uplink; macOS Internet Sharing is now live as an interim gateway, but automatic recovery remains blocked and unverified. See [gateway verification](macbook-gateway.md).
+- Replace workstation-dependent internet sharing with a resilient independent uplink; macOS Internet Sharing is live with an installed recovery daemon and verified scheduled NAT repair. Reboot, wake and bridge-loss recovery remain untested. See [gateway verification](macbook-gateway.md).
 - Verify DNS from host and containers, NFS mount identity and application-user permissions before starting dependent containers.
 - Bound Docker logs and review root filesystem growth. December 3 disk-full incident and requested daemon-wide log limit remain unverified in this import.
 - Preserve active transfers; do not restart services or resume paused imports without checking activity and approval.
